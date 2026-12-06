@@ -1,0 +1,8 @@
+{
+  "packageName": "com.ojtlogbook.app",
+  "versionCode": 6,
+  "versionName": "1.5.0",
+  "apkUrl": "https://github.com/LemorDev/OJT-Logbook-Releases/releases/download/v1.5.0/OJTLogbook-1.5.0.apk",
+  "apkSha256": "3fb8218f29ee9dad5a1c0ad98d84fa88c45cf721ff7d85883a59849b76d09c92",
+  "releaseNotes": "Journal DOCX/PDF export, improved weekly report layout, and Journal description grammar assistance."
+}
